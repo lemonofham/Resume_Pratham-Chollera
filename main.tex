@@ -1,0 +1,302 @@
+\documentclass[10pt]{article}
+\usepackage{verbatim}
+\usepackage{lipsum}
+\usepackage{amsmath}
+\usepackage{booktabs} 
+\usepackage[dvipsnames]{xcolor}
+\definecolor{ceruleanblue}{rgb}{0.10, 0.28, 0.75}
+\usepackage{mathtools}
+\usepackage{array}
+\usepackage{}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{mdwlist}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{wrapfig}
+\usepackage{microtype}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage{verbatim}
+\usepackage{url}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{wrapfig}
+\usepackage{titlesec}
+\usepackage{tfrupee}
+\newcommand{\tabitem}{\llap{   $ \ocircle$}}
+\usepackage{amsmath}
+\usepackage{gensymb}
+\definecolor{ceruleanblue}{rgb}{0.10, 0.28, 0.75}
+% \usepackage[colorlinks=true]{hyperref}
+\usepackage[colorlinks=true,linkcolor=black,anchorcolor=black,citecolor=black,filecolor=black,menucolor=black,runcolor=black,urlcolor=black]{hyperref}
+\usepackage{bookmark, latexsym, titlesec, verbatim, enumitem, marvosym, fancyhdr, tabularx, fontawesome5}
+\usepackage[utf8]{inputenc}
+\usepackage[table]{xcolor}
+\newcommand{\xfilll}[2][1ex]{
+	\dimen0=#2\advance\dimen0 by #1
+	\leaders\hrule height \dimen0 depth -#1\hfill}
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}
+\renewcommand\labelitemi{\raisebox{0.4ex}{\tiny$\bullet$}}
+\renewcommand{\labelitemii}{$\cdot$}
+\thispagestyle{empty}
+\pagestyle{empty}
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+% \usepackage[a4paper,bottom=6.4mm,left=14.11mm,right=14.11mm,top=126pt]{geometry}
+\usepackage[a4paper,bottom=0.2in,left=0.6in,right=0.6in,top = 0.2in]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[table, svgnames]{xcolor}
+\usepackage{hyphenat}
+\usepackage{romannum}
+\usepackage{anyfontsize}
+
+% \usepackage[empty]{fullpage}
+% \usepackage[usenames,dvipsnames]{color}
+% \usepackage[pdftex]{hyperref}
+% \usepackage{fontawesome}
+% \usepackage[misc]{ifsym}
+% \usepackage{array}
+% \usepackage{titlesec}
+
+\titleformat{\subsubsection}[runin]{\normalfont\normalsize\bfseries}{}{0pt}{}
+
+
+\setlength{\parindent}{0pt}
+\hyphenpenalty 10000
+
+
+%%%%%%% Command for Thick hline %%%%%%%%%%
+\makeatletter
+\newcommand{\thickhline}{%
+    \noalign {\ifnum 0=`}\fi \hrule height 0.7pt
+    \futurelet \reserved@a \@xhline
+}
+\newcolumntype{"}{@{\hskip\tabcolsep\vrule width 0.7pt\hskip\tabcolsep}}
+\makeatother
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%% Command Section Headers %%%%%%%%%%
+\newcommand{\xfill}[2][1ex]{
+	\dimen0=#2\advance\dimen0 by #1
+	\leaders\hrule height \dimen0 depth -#1\hfill
+}
+\renewcommand{\section}[1]{%
+  \vspace{5pt}
+  {\color{Blue}{\Large\scshape #1}}%
+  \par\vspace{-0.5em} % reduce space after title
+  {\color{Blue}\rule[0.5ex]{52.5em}{0.5pt}}%
+  \par\vspace{-0.3em} % adjust space before content
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%% Command Subsection Headers %%%%%%%
+\renewcommand{\subsection}[4]{
+	\def\temp{#4}
+	\vspace{2pt}
+	{
+		\large
+		{\color{Green} \textbf{#1}} | {\sl #2} \filldate{#3}
+		\ifx\temp\empty
+		\else
+		{
+			\\[0.1em]
+			\fontsize{11}{13.2}\selectfont
+			\sl #4
+		}
+		\fi
+	}
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%% Date Formatting %%%%%%%%%%%%%%%%
+\newcommand{\filldate}[1]{\strut\hfill {\small \textit{(#1)}}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%% Set itemize formatting %%%%%%%%%%%
+\renewcommand\labelitemi{\small$\bullet$}
+\setlist[itemize]{itemsep=-0.5mm, topsep=2.8pt, leftmargin=15pt, after=\vspace{1pt}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%% Edit if you want long header %%%%%%%
+% Long Header
+\newif\iflong
+\longtrue
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \iflong
+% 	\addtolength{\topmargin}{19mm}
+% \fi
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%				 First Page
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{center}
+\begin{tabular}{p{4cm} p{14cm}}
+ \parbox{2cm}{%
+\includegraphics[width=2.54cm,clip]{logo.png}
+} & 
+  \hspace{-1cm}\begin{minipage}[t]{10cm} % text block
+    \vspace{-0.6cm}
+    \textbf{Pratham Gautam Chollera} \\
+    \textbf{Electrical Engineering} \\
+    \textbf{Indian Institute of Technology Bombay} \\
+  \end{minipage}
+  \begin{tabular}{@{}l@{}}
+    \textbf{\faPhone\ 8850076774} \\
+    \textbf{\faEnvelope\ \href{mailto:24b1295@iitb.ac.in}{24b1295@iitb.ac.in}} \\
+  \end{tabular}
+\end{tabular}
+
+\vspace{0.2cm}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{  m{3cm}  m{3.5cm} m{6cm} m{2cm} m{1.3cm} } 
+      \hline
+      \textbf{Examination}  &
+      \textbf{University} &
+      \textbf{Institute} &
+      \textbf{Year} &
+      \textbf{Pointer} \\
+      \hline
+        Graduation &
+        IIT Bombay & 
+        IIT Bombay &
+        2028 &
+        8.89/10 \\
+        Intermediate &
+        HSC &
+        Pace Junior Science College 
+ &
+        2024 &
+        85\% \\
+        Matriculation &
+        ICSE &
+        City International School
+ &
+        2022 &
+        97.8\% \\
+      \hline
+    \end{tabular}
+\end{center}
+
+\vspace{-0.5em}
+
+%%%%%%%%% Minors & Honors %%%%%%%%%%%%%%%%
+Pursuing a {\bf Minor} in {\bf Computer Science and Engineering}
+
+\vspace{0.1cm}
+
+%%%%%%%%%%%%%%%%%%   Work Experience   %%%%%%%%%%%%%%%%%%
+
+\section{Work Experience}
+
+\subsection{AI Intern}{Careerbolt}{March 2025 - Present}{\textit{Mentor: Vibin Aravindakshan, Co-Founder \& CTO, ex-Director Salesforce (USA) }}
+\begin{itemize}
+
+    \item Developing Artificial Intelligence (\textbf{AI}) models in Python for Natural Language Processing \textbf{(NLP)} and grammar correction in regional languages for broader language inclusivity. 
+
+    \item Designing \textbf{text-to-speech} systems for regional languages like Sanskrit \& Hindi to support accessibility in India.
+
+\end{itemize}
+
+
+\subsection{Software Developer}{AUV-IIT Bombay}{Oct 2024 - Present}{\textit{Guide: Prof. Leena Vachhani, Systems and Controls Engineering, IIT Bombay}}
+\begin{itemize}
+    \item Developed an object detection system in Python using \textbf{OpenCV} for the Autonomous Underwater Vehicle (AUV).
+
+    \item Designed a PID-based allocator to control four thrusters, enabling the AUV to navigate and reach target points.
+
+    \item Created a mission planner to autonomously control the AUV based on real-time detected objects.
+    
+    \item Integrated vision system, allocator, and mission planner using ROS2 to achieve coordinated autonomous operation.
+    
+\end{itemize}
+
+\vspace{-0.1em}
+
+\section{Key Projects}
+
+\subsection{Formal Methods}{Research Project}{August 2025 - Present}{
+\textit{Guide: Prof. Supratik Chakraborty}
+}
+\begin{itemize}
+
+    \item Working on formal verification of machine learning models to improve the trustworthiness of ML systems.
+
+    \item Implemented a custom Satisfiability \textbf{(SAT)} solver for Sudoku through Conjunctive Normal Form (CNF) encoding.
+    
+\end{itemize}
+
+\subsection{Transformer-Based Word Prediction System}{Course Project}{May - July 2025}{\textit{Introduction to ML \& NLP}} 
+\begin{itemize}
+    \item Fine-tuned a pretrained GPT-2 transformer model for next-word prediction using Hugging Face’s transformers library, including data loading, tokenization, and preprocessing of large text corpora.
+    
+    \item Trained the model using Trainer API, evaluated performance with metrics such as perplexity and top-k accuracy, and compared results with baseline LSTM models to benchmark improvements in language modeling accuracy.
+    
+\end{itemize}
+
+\subsection{Squid Game–Inspired Online Multiplayer Game}{Careerbolt}{Dec 2024 - Feb 2025}{\textit{Mentor: Vibin Aravindakshan, Co-Founder \& CTO}}
+\begin{itemize}
+    \item Developed a Squid Game–inspired \textbf{real-time} web application using Django, and optimized the platform for scalability and high concurrency, supporting interactive gameplay for a large user base. 
+    
+    \item Implemented user authentication and persistent sessions, ensuring a secure and seamless player experience.
+    
+    \item Built a secure password reset mechanism featuring unique ID verification for enhanced account safety.
+    
+    \item Developed match history tracking with a structured database \textbf{backend} to store and retrieve player statistics.
+
+\end{itemize}
+
+\enlargethispage{2\baselineskip}
+
+\vspace{-0.1em}
+
+%%%%%%%%%%%% Key Courses %%%%%%%%%%%%
+\section{Key Courses}
+\vspace{0.13cm}
+\begin{tabularx}{\textwidth}{ p{3.5cm}  m{13.5cm} }
+	\textbf{Electrical} & Probability \& Random Processes, Signal Processing  \\ 
+	\textbf{Computer Science} & Cryptography, ML \& NLP, DS Fundamentals, Handwritten Digit Recognition  \\
+    \textbf{Mathematics} & Calculus, Differential Equations, Linear Algebra \\
+
+\end{tabularx}
+
+\vspace{-0.1em}
+
+%%%%%%%%% Scholastic %%%%%%%%%%%%%%%%%%%%%
+
+\section{Scholastic Achievements}
+\begin{itemize}
+
+	\item Secured {\bf All India Rank 400} in the \textbf{Joint Entrance Examination Advanced} among 180,000\texttt{+} students \hfill{\sl \small 2024}
+
+    \item Secured \textbf{All India Rank 1} in \textbf{IPM Exam} conducted by Institute for Promotion of Mathematics \hfill{\sl \small 2020}
+
+
+\end{itemize}
+
+\vspace{-1.5em}
+
+%%%%%%%%%%%% Technical Skills %%%%%%%%%%%%
+
+\begin{center}
+\footnotesize
+\begin{tabular}{|>{\centering\arraybackslash}m{3cm}|
+                    >{\centering\arraybackslash}m{\dimexpr\textwidth-3cm-2\tabcolsep-2\arrayrulewidth\relax}|}
+    \hline
+    \multicolumn{2}{|c|}{\rule{0pt}{12pt} \normalsize \textbf{Technical Skills}} \\
+    \hline
+    \normalsize  Languages & \rule{0pt}{12pt} \normalsize  Python, C\texttt{++}, C, Bash, Django, SQL, Git, Java, JavaScript, React, HTML, CSS \\
+    \hline
+    \normalsize  Frameworks & \rule{0pt}{14pt} \normalsize  Hugging Face Products, BERT, NLTK, OpenCV, YOLO, PyTorch, Tensorflow, Keras, PyCryptodome, scikit-learn, SciPy, Seaborn, Pandas \\
+    \hline
+    \normalsize  Microcontrollers & \rule{0pt}{12pt} \normalsize  ESP32, Raspberry Pi Pico, Arduino \\
+    \hline
+\end{tabular}
+\end{center}
+
+\end{document}
